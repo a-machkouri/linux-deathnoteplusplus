@@ -1,4 +1,4 @@
-![DeathNote++ Linux ARM64 Preview with our notebook penguin](banner.png)
+![DeathNote++ Linux ARM64 Preview with our notebook penguin](assets/banner.png)
 
 # DeathNote++ for Linux
 
@@ -6,9 +6,9 @@ DeathNote++ is a desktop text and code editor with a notebook-inspired interface
 
 <p align="center"><strong>Version 1.66.23</strong> · Debian 12 ARM64 Preview · <a href="https://github.com/a-machkouri/linux-deathnoteplusplus/releases/latest">Release notes</a></p>
 
-<p align="center"><a href="https://github.com/a-machkouri/linux-deathnoteplusplus/releases/latest/download/deathnote-plus-plus-linux-arm64.deb"><img src="download-button.png" alt="Download the DeathNote++ ARM64 Debian package" width="260"></a></p>
+<p align="center"><a href="https://github.com/a-machkouri/linux-deathnoteplusplus/releases/latest/download/deathnote-plus-plus-linux-arm64.deb"><img src="assets/download-button.png" alt="Download the DeathNote++ ARM64 Debian package" width="260"></a></p>
 
-## <img src="icon-notebook.png" alt="" width="20" height="20"> Editor features
+## <img src="assets/icon-notebook.png" alt="" width="20" height="20"> Editor features
 
 | Feature | What you can do |
 | --- | --- |
@@ -17,7 +17,7 @@ DeathNote++ is a desktop text and code editor with a notebook-inspired interface
 | **Code editing** | Use syntax highlighting and formatting for HTML, CSS, JavaScript, TypeScript, JSON, PHP, and Python. |
 | **Git and history** | Compare a file with its last committed version and recover edits through Local History. |
 
-## <img src="icon-terminal.png" alt="" width="20" height="20"> Install or update on Debian ARM64
+## <img src="assets/icon-terminal.png" alt="" width="20" height="20"> Install or update on Debian ARM64
 
 The preview was tested on **Debian 12 ARM64** in a desktop VM. It needs an ARM64 desktop session and WebKitGTK 4.1 version 2.40 or newer. APT installs dependencies from your configured repositories.
 
@@ -45,7 +45,7 @@ deathnote-plus-plus notes.md
 
 Use **Ctrl+S** to save.
 
-## <img src="icon-git.png" alt="" width="20" height="20"> Compare Git changes
+## <img src="assets/icon-git.png" alt="" width="20" height="20"> Compare Git changes
 
 Open a Git project folder, click the branch name in the footer, and select a changed file to compare it with the last commit.
 
